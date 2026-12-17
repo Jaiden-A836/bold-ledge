@@ -1,0 +1,92 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Bold Ledge",
+    "slug": "bold-ledge",
+    "genre": "platformer",
+    "seed": 514196901,
+    "os_target": "macos",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "walkers",
+        "name": "Patrolling Walkers",
+        "desc": "Enemies that pace along platforms and can be stomped"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "floaty_jump",
+        "name": "Floaty Jump",
+        "desc": "Slow, long jumps with lots of air time"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "coin_rush",
+        "name": "Coin Rush",
+        "desc": "Take every coin to reveal the exit",
+        "extra": {
+          "controls": "Left and Right to run, Up or W to jump. Hold a direction while jumping to leap forward.",
+          "intro": "Take every coin to make the exit flag appear, then run for it."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "blueprint",
+        "name": "Blueprint",
+        "desc": "Thin technical line drawing",
+        "extra": {
+          "font": "\"Avenir Next\", Futura, \"Segoe UI\", sans-serif",
+          "frame": "dashed",
+          "radius": "4px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "ocean_pulse",
+        "name": "Ocean Pulse",
+        "desc": "Sky blue on deep navy, calm sine-wave sound",
+        "extra": {
+          "accent": "#38BDF8",
+          "bg": "#06182B",
+          "danger": "#FB7185",
+          "root": "146.83",
+          "scale": "0, 2, 4, 7, 9",
+          "tempo": "96",
+          "text": "#DFF3FF",
+          "wave": "Sine"
+        }
+      }
+    },
+    "params": {
+      "hazards": 1,
+      "height": 14,
+      "hue_shift": -20,
+      "targets": 8,
+      "tick_ms": 79,
+      "tone_shift": -2,
+      "turn_limit": 556,
+      "width": 36
+    },
+    "description": "Bold Ledge is a platformer with Floaty Jump movement, Patrolling Walkers as hazards and Coin Rush rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies."
+  },
+  "fingerprint": "a9221bb43e7c36a246e4ce669ab0572a6dca0e931b106b88ec8adcbbaa9322c7",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "bold_ledge/__init__.py",
+    "bold_ledge/__main__.py",
+    "bold_ledge/base.py",
+    "bold_ledge/game.py",
+    "bold_ledge/audio.py",
+    "bold_ledge/ui.py",
+    "tests/test_game.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
